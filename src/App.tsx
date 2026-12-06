@@ -160,14 +160,114 @@ function App() {
         </div>
       </section>
 
-      {/* Секция Контакты (Заглушка) */}
+      {/* Секция Контакты */}
       <section id="contacts" className="py-24 bg-neutral-900 text-white">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold mb-4">Контакты</h2>
-          <p className="text-neutral-400 mb-8">Свяжитесь с нами любым удобным способом</p>
-          <div className="text-xl font-semibold text-amber-500">+7 (999) 000-00-00</div>
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-extrabold mb-4">Свяжитесь с нами</h2>
+            <p className="text-neutral-400 max-w-2xl mx-auto">
+              Оставьте заявку, и мы перезвоним в течение 15 минут. Или напишите нам напрямую.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {/* Левая часть: Контактная информация */}
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-sm font-semibold text-amber-500 uppercase tracking-wider mb-2">Телефон</h3>
+                <a href="tel:+79990000000" className="text-2xl md:text-3xl font-bold hover:text-amber-500 transition-colors">
+                  +7 (999) 000-00-00
+                </a>
+                <p className="text-neutral-400 mt-1">Ежедневно с 8:00 до 22:00</p>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-semibold text-amber-500 uppercase tracking-wider mb-2">Мессенджер</h3>
+                <a 
+                  href="https://max.ru" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-xl font-semibold hover:text-amber-500 transition-colors"
+                >
+                  Написать в MAX
+                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                </a>
+              </div>
+
+              <div>
+                <h3 className="text-sm font-semibold text-amber-500 uppercase tracking-wider mb-2">Регион работы</h3>
+                <p className="text-lg text-neutral-300">
+                  Работаем по городу и области. <br/>
+                  Выезд на объект и доставка пиломатериалов — в день обращения.
+                </p>
+              </div>
+            </div>
+
+            {/* Правая часть: Форма заявки */}
+            <div className="bg-neutral-800 p-8 rounded-2xl border border-neutral-700">
+              <form 
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  alert('Спасибо! Заявка принята. Мы скоро свяжемся с вами.');
+                  // Здесь позже можно будет добавить реальную отправку данных
+                  e.currentTarget.reset();
+                }}
+                className="space-y-4"
+              >
+                <div>
+                  <label htmlFor="name" className="block text-sm font-medium text-neutral-300 mb-1">Ваше имя</label>
+                  <input 
+                    type="text" 
+                    id="name" 
+                    required
+                    className="w-full px-4 py-3 bg-neutral-900 border border-neutral-700 rounded-lg text-white placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all"
+                    placeholder="Иван Иванов"
+                  />
+                </div>
+                
+                <div>
+                  <label htmlFor="phone" className="block text-sm font-medium text-neutral-300 mb-1">Телефон</label>
+                  <input 
+                    type="tel" 
+                    id="phone" 
+                    required
+                    className="w-full px-4 py-3 bg-neutral-900 border border-neutral-700 rounded-lg text-white placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all"
+                    placeholder="+7 (___) ___-__-__"
+                  />
+                </div>
+
+                <div>
+                  <label htmlFor="message" className="block text-sm font-medium text-neutral-300 mb-1">Что нужно сделать?</label>
+                  <textarea 
+                    id="message" 
+                    rows={4}
+                    className="w-full px-4 py-3 bg-neutral-900 border border-neutral-700 rounded-lg text-white placeholder-neutral-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition-all resize-none"
+                    placeholder="Например: нужна доставка доски 50мм или вызвать эвакуатор"
+                  />
+                </div>
+
+                <button 
+                  type="submit"
+                  className="w-full bg-amber-500 hover:bg-amber-600 text-neutral-900 font-bold py-4 rounded-lg text-lg transition-all hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-amber-500/20"
+                >
+                  Отправить заявку
+                </button>
+                
+                <p className="text-xs text-neutral-500 text-center mt-4">
+                  Нажимая кнопку, вы соглашаетесь на обработку персональных данных
+                </p>
+              </form>
+            </div>
+          </div>
         </div>
       </section>
+
+      {/* Футер */}
+      <footer className="bg-neutral-950 text-neutral-500 py-8 border-t border-neutral-800">
+        <div className="max-w-6xl mx-auto px-4 text-center text-sm">
+          <p>© {new Date().getFullYear()} СТРОЙМАСТЕР. Все права защищены.</p>
+        </div>
+      </footer>
     </div>
   )
 }
