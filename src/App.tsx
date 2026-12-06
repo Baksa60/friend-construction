@@ -42,21 +42,35 @@ function App() {
               Оставить заявку
             </a>
             <a 
-              href="https://wa.me/79990000000" 
+              href="https://max.ru" /* ЗАМЕНИТЬ на реальную ссылку для MAX */
               target="_blank"
               rel="noopener noreferrer"
               className="bg-neutral-800 hover:bg-neutral-700 text-white font-semibold px-8 py-4 rounded-xl text-lg transition-all border border-neutral-700"
             >
-              Написать в WhatsApp
+              Написать в MAX
             </a>
           </div>
         </div>
       </section>
 
-      {/* Заглушки для следующих секций (пока пустые) */}
-      <section id="services" className="py-20 bg-white"><div className="max-w-6xl mx-auto px-4"><h2 className="text-3xl font-bold">Услуги (в разработке)</h2></div></section>
-      <section id="about" className="py-20 bg-neutral-50"><div className="max-w-6xl mx-auto px-4"><h2 className="text-3xl font-bold">О нас (в разработке)</h2></div></section>
-      <section id="contacts" className="py-20 bg-neutral-900 text-white"><div className="max-w-6xl mx-auto px-4"><h2 className="text-3xl font-bold">Контакты (в разработке)</h2></div></section>
+      {/* Заглушки для следующих секций */}
+      <section id="services" className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold">Услуги (в разработке)</h2>
+        </div>
+      </section>
+      
+      <section id="about" className="py-20 bg-neutral-50">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold">О нас (в разработке)</h2>
+        </div>
+      </section>
+      
+      <section id="contacts" className="py-20 bg-neutral-900 text-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold">Контакты (в разработке)</h2>
+        </div>
+      </section>
     </div>
   )
 }
