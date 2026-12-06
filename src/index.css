@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Добавим плавную прокрутку для якорных ссылок */
+html {
+  scroll-behavior: smooth;
+}
